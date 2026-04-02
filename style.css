@@ -1,0 +1,256 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #FFF8E1; 
+    color: #212121;
+    height: auto !important;
+}
+
+header {
+    background-color: #FFB300; 
+    padding: 20px 5%;
+    display: flex;
+    align-items: center;
+    position: relative; 
+    height: 80px;
+    z-index: 100;
+}
+
+.logo-img {
+    height: auto; 
+    width: 100px;
+    position: absolute;
+    top: 5px;
+    left: 5%;
+    z-index: 110;
+}
+
+nav {
+    flex-grow: 1;
+    display: flex;
+    justify-content: flex-end; 
+    align-items: center;    
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    align-content: flex-start;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    margin-left: 135px; 
+}
+
+nav ul li a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #D32F2F; 
+}
+
+.bc-wallpaper {
+    background-image: url('img/main2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100%; 
+    display: flex;
+    position: relative;
+}
+
+.bc-overlay {
+    background-color: rgba(0, 0, 0, 0.5); 
+    width: 100%;
+    display: flex;
+    align-items: top;
+    padding: 100px 30%;
+}
+
+.grill-img{
+    width: 450px;
+    height: auto;
+    margin: 30px 0;
+    border-radius: 15px;
+    border: 1px solid #FFB300;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+
+}
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 700px;
+    color: white;
+}
+
+.content h1 {
+    font-size: 60px;
+    margin: 0 0 10px 0;
+    color: #FFB300;
+}
+
+.tagline {
+    font-size: 24px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.description {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/*------------------------------------------------------------------Product Page------------------------------------------------------------------- */
+
+.product-page-content {
+    text-align: center;
+    padding: 20px 5%;
+}
+
+.main-heading {
+    font-size: 50px;
+    color: #D32F2F;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+.product-intro {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.intro-img {
+    width: 100%;
+    max-width: 750px; 
+    height: auto;
+    border-radius: 20px;
+    border: 3px solid #FFB300;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.intro-text {
+    /* max-width: 900px; */
+    padding: 0 70px;
+    margin: 25px auto 0;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #444;
+}
+
+.product-queue {
+    display: flex;
+    justify-content: center; 
+    gap: 10px;              
+    margin-top: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 10px;
+    border-radius: 15px;
+    border: 2px solid #FFB300;
+    width: 500px;
+    height: auto;           
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card h2 {
+    color: #D32F2F;
+    margin: 15px 0 10px 0;
+}
+
+.card p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #444;
+}
+
+/*hover effect*/
+.zoom-box {
+    overflow: hidden; 
+    border-radius: 10px;
+    height: 300px;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    transition: transform 0.4s ease; 
+}
+
+.card:hover img {
+    transform: scale(1.15); 
+}
+
+.main-content {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/*Contact Page */
+
+.contact-container {
+    display: flex;           
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;        
+    min-height: 70vh;
+}
+
+.address-box {
+    flex: 1;                   
+    text-align: left;
+}
+
+.address-box h1 {
+    font-size: 50px;
+    color: #D32F2F;            
+    margin-bottom: 30px;
+}
+
+.contact-details p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.map-box {
+    flex: 1;                  
+}
+
+.map-wrapper {
+    border: 5px solid #FFB300; 
+    border-radius: 20px;       
+    overflow: hidden;
+    box-shadow: 10px 10px 30px rgba(0,0,0,0.1);
+}
+
+.map-img {
+    width: 100%;
+    display: block;
+    height: auto;
+}
+
+/*for the mobile responsiveness*/
+
+@media (max-width: 800px) {
+    .contact-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .address-box {
+        text-align: center;
+    }
+}
